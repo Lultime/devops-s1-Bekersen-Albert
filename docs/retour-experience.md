@@ -1,0 +1,1 @@
+#Au debut j ai eu du mal a m adapter ,j'ai fait plusieurs erreurs puis j'ai recommence\nJ'avais eu du mal a m adapter avec git status qui me donnait souvent erreur ,\n puis j'avais fait des erreur d'iterpellation qui m'a coute plusieurs heures.\n
